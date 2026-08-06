@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AeroCasillero.DAL/AeroCasillero.DAL.csproj" Id="8f5ebece-5cfa-4ccf-bc2d-e8e2632c4f13" />
+  <Project Path="AeroCasillero.DTO/AeroCasillero.DTO.csproj" Id="671ed5c3-34c8-445f-91d4-04d8eee8f10c" />
+  <Project Path="AeroCasillero.Entities/AeroCasillero.Entities.csproj" Id="37e15abe-0dc4-4394-9371-21cc8560b394" />
+  <Project Path="AeroCasillero.Interfaces/AeroCasillero.Interfaces.csproj" Id="66839de0-a4db-4e55-934b-8bbadc15d83f" />
+  <Project Path="AeroCasillero.UI/AeroCasillero.UI.csproj" Id="4985aa57-2088-44cd-a268-66f65d077fe0" />
+  <Project Path="AeroCasillero.Util/AeroCasillero.Util.csproj" Id="e34174ea-a60a-4bf7-b482-499d45c77f0b" />
+  <Project Path="Casillero.BILL/AeroCasillero.BILL.csproj" Id="b12ffd95-04dc-47f7-af60-2b586d8b38b1" />
+</Solution>
